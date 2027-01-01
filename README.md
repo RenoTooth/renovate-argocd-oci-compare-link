@@ -19,6 +19,15 @@ In the update PR from `0.9.1` to `0.9.3`, the release notes come from the correc
 - <https://github.com/actions/actions-runner-controller/compare/v0.9.1...v0.9.2>
 - <https://github.com/actions/actions-runner-controller/compare/v0.9.2...v0.9.3>
 
+See [pull request #1](https://github.com/RenoTooth/renovate-argocd-oci-compare-link/pull/1).
+
+### Some links may look correct
+
+On the hosted app, a run can show a mix of wrong and correct links.
+Renovate caches each compare link for 55 minutes by source URL, `packageName` and version pair, without `depName`.
+The likely cause of the mix is that another repository cached the link for the same chart with a short `depName`, for example through the `helmv3` manager.
+With an empty cache, both links are wrong.
+
 ## Expected behavior
 
 The "Compare Source" links use the chart's own tags, like the release notes do:
