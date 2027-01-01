@@ -21,6 +21,8 @@ In the update PR from `0.9.1` to `0.9.3`, the release notes come from the correc
 
 See [pull request #1](https://github.com/RenoTooth/renovate-argocd-oci-compare-link/pull/1).
 
+For a comparison of `main` and the fix with empty caches, see [RenoToothLab/renovate-argocd-oci-compare-link](https://github.com/RenoToothLab/renovate-argocd-oci-compare-link).
+
 ### Some links may look correct
 
 On the hosted app, a run can show a mix of wrong and correct links.
