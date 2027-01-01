@@ -1,0 +1,13 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "argocd": {
+    "managerFilePatterns": ["/^application\\.yaml$/"]
+  },
+  "packageRules": [
+    {
+      "description": "Keep the reproduction stable",
+      "matchManagers": ["argocd"],
+      "allowedVersions": "0.9.3"
+    }
+  ]
+}
